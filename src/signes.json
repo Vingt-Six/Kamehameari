@@ -1,0 +1,148 @@
+{
+  "prononcer": {
+    "は": "歯", "へ": "屁",
+    "きって": "切手", "きて": "来て", "おと": "音", "おっと": "夫", "ざっし": "雑誌", "ひゃく": "百", "きゃく": "客",
+    "びょういん": "病院", "びよういん": "美容院", "しゃしん": "写真", "ほん": "本", "さんぽ": "散歩", "きんえん": "禁煙",
+    "こな": "粉", "とうきょう": "東京", "せんせい": "先生", "おおきい": "大きい", "ゆき": "雪", "ゆうき": "勇気",
+    "かき": "柿", "かぎ": "鍵", "かさ": "傘", "わたしは がくせいです。": "私は学生です。", "がっこうへ いきます。": "学校へ行きます。",
+    "みずを のみます。": "水を飲みます。", "ときどき": "時々", "ひとびと": "人々", "くじから ごじまで": "九時から五時まで"
+  },
+  "lecons": [
+    {
+      "id": "tiret", "signe": "ー", "nom": "Le tiret long",
+      "resume": "Il allonge la voyelle juste avant.",
+      "texte": ["ー ne se prononce pas tout seul : tu tiens la voyelle précédente deux fois plus longtemps.", "On le voit presque toujours en katakana, dans les mots venus de l'étranger."],
+      "taper": "Au clavier, tape le tiret : ko-hi- donne コーヒー.",
+      "exemples": [{"ja": "コーヒー", "ro": "kōhī", "fr": "café"}, {"ja": "ケーキ", "ro": "kēki", "fr": "gâteau"}, {"ja": "タクシー", "ro": "takushī", "fr": "taxi"}],
+      "paires": [[{"ja": "ビル", "ro": "biru", "fr": "immeuble"}, {"ja": "ビール", "ro": "bīru", "fr": "bière"}]],
+      "questions": [
+        {"son": "ビール", "options": ["ビール", "ビル"]},
+        {"q": "Comment se lit ce mot ?", "ja": "ケーキ", "options": ["kēki", "keki", "kekī", "kekki"]},
+        {"son": "ビル", "options": ["ビル", "ビール"]},
+        {"q": "Que fait le ー ?", "options": ["Il allonge la voyelle d'avant", "Il coupe le mot en deux", "Il double la consonne", "Il ne sert à rien"]}
+      ]
+    },
+    {
+      "id": "petit-tsu", "signe": "っ", "nom": "Le petit tsu",
+      "resume": "Une toute petite pause, puis la consonne qui suit claque.",
+      "texte": ["っ (ッ en katakana) ne se lit jamais « tsu ». Tu bloques ta voix un court instant, puis tu dis la suite.", "En romaji, on double la consonne : kitte, zasshi, beddo."],
+      "taper": "Au clavier, double la consonne : kitte donne きって.",
+      "exemples": [{"ja": "きって", "ro": "kitte", "fr": "timbre"}, {"ja": "ざっし", "ro": "zasshi", "fr": "magazine"}, {"ja": "ベッド", "ro": "beddo", "fr": "lit"}],
+      "paires": [[{"ja": "きて", "ro": "kite", "fr": "viens"}, {"ja": "きって", "ro": "kitte", "fr": "timbre"}], [{"ja": "おと", "ro": "oto", "fr": "son, bruit"}, {"ja": "おっと", "ro": "otto", "fr": "mari"}]],
+      "questions": [
+        {"son": "きって", "options": ["きって", "きて", "きつて"]},
+        {"q": "Comment se lit ce mot ?", "ja": "ざっし", "options": ["zasshi", "zashi", "zatsushi", "zāshi"]},
+        {"son": "おと", "options": ["おと", "おっと"]},
+        {"son": "おっと", "options": ["おっと", "おと", "おつと"]}
+      ]
+    },
+    {
+      "id": "petits-ya", "signe": "ゃゅょ", "nom": "Les petits ya, yu, yo",
+      "resume": "Ils se collent au kana d'avant pour faire un seul son.",
+      "texte": ["き + petit ゃ donne きゃ : kya, d'un seul coup. Avec un grand や, ce serait ki-ya, en deux temps.", "Seule la taille change, donc regarde bien : ゃ est plus petit et posé en bas."],
+      "taper": "Au clavier, tape le son entier : hyaku donne ひゃく.",
+      "exemples": [{"ja": "ひゃく", "ro": "hyaku", "fr": "cent"}, {"ja": "しゃしん", "ro": "shashin", "fr": "photo"}, {"ja": "きゃく", "ro": "kyaku", "fr": "client, invité"}],
+      "paires": [[{"ja": "びょういん", "ro": "byōin", "fr": "hôpital"}, {"ja": "びよういん", "ro": "biyōin", "fr": "salon de coiffure"}]],
+      "questions": [
+        {"son": "びょういん", "options": ["びょういん", "びよういん"]},
+        {"q": "Comment se lit ce mot ?", "ja": "ひゃく", "options": ["hyaku", "hiyaku", "hiyoku", "haku"]},
+        {"son": "びよういん", "options": ["びよういん", "びょういん"]},
+        {"q": "Comment écrit-on « shashin » ?", "options": ["しゃしん", "しやしん", "しゅしん", "さしん"]}
+      ]
+    },
+    {
+      "id": "n", "signe": "ん", "nom": "Le n tout seul",
+      "resume": "Le seul kana sans voyelle. Il compte pour un temps entier.",
+      "texte": ["Tiens le son n un peu plus longtemps qu'en français, sans le mélanger à la voyelle d'avant : ほん se dit « honn », jamais « hon » comme dans « bon ».", "Devant b, p et m, il sonne plutôt comme un m : さんぽ se dit presque « sampo »."],
+      "taper": "Au clavier, ajoute une apostrophe si une voyelle suit : kin'en donne きんえん.",
+      "exemples": [{"ja": "ほん", "ro": "hon", "fr": "livre"}, {"ja": "さんぽ", "ro": "sanpo", "fr": "promenade"}, {"ja": "きんえん", "ro": "kin'en", "fr": "interdiction de fumer"}],
+      "paires": [[{"ja": "こな", "ro": "kona", "fr": "poudre"}, {"ja": "こんな", "ro": "konna", "fr": "ce genre de"}]],
+      "questions": [
+        {"son": "こんな", "options": ["こんな", "こな"]},
+        {"q": "Combien de temps compte ほん ?", "options": ["Deux : ho, n", "Un seul", "Trois", "Quatre"]},
+        {"son": "こな", "options": ["こな", "こんな"]},
+        {"q": "Comment écrit-on « sanpo » ?", "options": ["さんぽ", "さぽ", "さっぽ", "さんほ"]}
+      ]
+    },
+    {
+      "id": "voyelles", "signe": "おう", "nom": "Les voyelles longues",
+      "resume": "En hiragana, on allonge avec une voyelle de plus.",
+      "texte": ["おう se lit comme un long « ō », pas « o-ou ». えい se lit comme un long « é ».", "La longueur change le sens du mot, donc prends ton temps."],
+      "taper": "Au clavier, tape toutes les voyelles : toukyou donne とうきょう.",
+      "exemples": [{"ja": "とうきょう", "ro": "tōkyō", "fr": "Tokyo"}, {"ja": "せんせい", "ro": "sensei", "fr": "professeur"}, {"ja": "おおきい", "ro": "ōkii", "fr": "grand"}],
+      "paires": [[{"ja": "おばさん", "ro": "obasan", "fr": "tante"}, {"ja": "おばあさん", "ro": "obāsan", "fr": "grand-mère"}], [{"ja": "ゆき", "ro": "yuki", "fr": "neige"}, {"ja": "ゆうき", "ro": "yūki", "fr": "courage"}]],
+      "questions": [
+        {"son": "おばあさん", "options": ["おばあさん", "おばさん"]},
+        {"q": "Comment se lit ce mot ?", "ja": "とうきょう", "options": ["tōkyō", "tokyo", "toukiyou", "tōkyo"]},
+        {"son": "ゆき", "options": ["ゆき", "ゆうき"]},
+        {"son": "おばさん", "options": ["おばさん", "おばあさん"]}
+      ]
+    },
+    {
+      "id": "accents", "signe": "゛゜", "nom": "Les deux traits et le rond",
+      "resume": "Deux traits durcissent le son, le rond donne un p.",
+      "texte": ["Avec ゛ : k devient g, s devient z, t devient d, h devient b. か ka, が ga.", "Le rond ゜ ne va que sur la ligne du h : は ha, ば ba, ぱ pa.", "じ et ぢ se disent pareil (ji), ず et づ aussi (zu). じ et ず sont de loin les plus courants."],
+      "taper": "Au clavier, tape directement le son : ga, za, da, ba, pa.",
+      "exemples": [{"ja": "かぎ", "ro": "kagi", "fr": "clé"}, {"ja": "パン", "ro": "pan", "fr": "pain"}, {"ja": "かばん", "ro": "kaban", "fr": "sac"}],
+      "paires": [[{"ja": "かき", "ro": "kaki", "fr": "kaki"}, {"ja": "かぎ", "ro": "kagi", "fr": "clé"}]],
+      "questions": [
+        {"son": "かぎ", "options": ["かぎ", "かき"]},
+        {"q": "は avec un rond, ça donne ?", "options": ["ぱ, pa", "ば, ba", "が, ga", "ほ, ho"]},
+        {"son": "かき", "options": ["かき", "かぎ"]},
+        {"q": "Comment se lit ce mot ?", "ja": "かばん", "options": ["kaban", "kahan", "kapan", "gaban"]}
+      ]
+    },
+    {
+      "id": "petites-voyelles", "signe": "ァィェォ", "nom": "Les petites voyelles",
+      "resume": "Pour écrire des sons qui n'existent pas en japonais.",
+      "texte": ["La petite voyelle remplace celle du kana d'avant : フ (fu) + ォ donne フォ, fo. テ (te) + ィ donne ティ, ti.", "On ne les voit qu'en katakana, dans les mots étrangers."],
+      "taper": "Au clavier : fo donne フォ, che donne チェ, thi donne ティ.",
+      "exemples": [{"ja": "フォーク", "ro": "fōku", "fr": "fourchette"}, {"ja": "パーティー", "ro": "pātī", "fr": "fête"}, {"ja": "チェック", "ro": "chekku", "fr": "vérification"}],
+      "paires": [],
+      "questions": [
+        {"q": "Comment se lit ce mot ?", "ja": "フォーク", "options": ["fōku", "fuōku", "fuku", "hōku"]},
+        {"q": "Comment écrit-on « ti » ?", "options": ["ティ", "テイ", "チ", "テ"]},
+        {"son": "パーティー", "options": ["パーティー", "パーテー", "パーチー"]},
+        {"q": "Comment se lit ce mot ?", "ja": "チェック", "options": ["chekku", "chiekku", "cheku", "chiku"]}
+      ]
+    },
+    {
+      "id": "particules", "signe": "は へ を", "nom": "Les particules qui trichent",
+      "resume": "Trois kana changent de son quand ils servent de particule.",
+      "texte": ["Une particule est un petit mot collé après un autre, qui dit son rôle dans la phrase.", "は marque le thème et se lit « wa ». へ indique la direction et se lit « é ». を marque l'objet et se lit « o ».", "C'est pour ça que こんにちは se dit « konnichiwa »."],
+      "taper": "Au clavier, on tape le kana écrit : ha pour は, he pour へ, wo pour を.",
+      "exemples": [{"ja": "わたしは がくせいです。", "ro": "watashi wa gakusei desu", "fr": "Je suis étudiant."}, {"ja": "がっこうへ いきます。", "ro": "gakkō e ikimasu", "fr": "Je vais à l'école."}, {"ja": "みずを のみます。", "ro": "mizu o nomimasu", "fr": "Je bois de l'eau."}],
+      "paires": [],
+      "questions": [
+        {"q": "Comment se lit は dans cette phrase ?", "ja": "わたしは がくせいです。", "options": ["wa", "ha", "ba", "a"]},
+        {"q": "Comment se lit へ dans cette phrase ?", "ja": "がっこうへ いきます。", "options": ["é", "hé", "pé", "ni"]},
+        {"q": "À quoi sert を ?", "ja": "みずを のみます。", "options": ["À marquer l'objet : ce qu'on boit", "À poser une question", "À dire où on va", "À dire « et »"]},
+        {"q": "Et comment se lit は dans はな, fleur ?", "ja": "はな", "options": ["ha, car ce n'est pas une particule", "wa, toujours", "a", "ba"]}
+      ]
+    },
+    {
+      "id": "vague", "signe": "～", "nom": "La vague",
+      "resume": "Elle tient la place d'un mot, ou veut dire « de… à… ».",
+      "texte": ["Dans cette app, ～さん veut dire « n'importe quel nom, puis さん » : たなかさん, トムさん. La vague ne se prononce pas et tu n'as pas à la taper.", "Dans la vraie vie, entre deux nombres, elle veut dire « de… à… » : 9じ～5じ, de 9 h à 5 h."],
+      "exemples": [{"ja": "～さん", "ro": "… san", "fr": "M. …, Mme …", "son": "たなかさん"}, {"ja": "9じ～5じ", "ro": "ku-ji kara go-ji made", "fr": "de 9 h à 5 h", "son": "くじから ごじまで"}],
+      "paires": [],
+      "questions": [
+        {"q": "Que veut dire la vague ici ?", "ja": "～さん", "options": ["Un nom vient à sa place", "On allonge le son", "C'est une question", "On répète le mot"]},
+        {"q": "Que veut dire ce panneau ?", "ja": "10じ～8じ", "options": ["De 10 h à 8 h", "10 h ou 8 h", "Environ 10 h 08", "Fermé à 10 h"]},
+        {"q": "Quel signe allonge une voyelle ?", "options": ["ー", "～", "っ", "、"]}
+      ]
+    },
+    {
+      "id": "ponctuation", "signe": "。「」", "nom": "Ponctuation et autres signes",
+      "resume": "Le point, la virgule, les guillemets, et les signes de cette app.",
+      "texte": ["。 est le point, 、 la virgule, 「 」 les guillemets, ・ sépare des mots (アン・スミス).", "々 répète le kanji d'avant : 時々 se lit ときどき.", "Dans cette app, ［お］なまえ veut dire que お est facultatif, plus poli. べんきょう〈する〉 veut dire qu'on ajoute する pour en faire un verbe. ／ sépare deux façons de dire la même chose."],
+      "exemples": [{"ja": "時々", "ro": "tokidoki", "fr": "parfois", "son": "ときどき"}, {"ja": "人々", "ro": "hitobito", "fr": "les gens", "son": "ひとびと"}],
+      "paires": [],
+      "questions": [
+        {"q": "Que veut dire ［お］ ici ?", "ja": "［お］なまえ", "options": ["お est facultatif, plus poli", "お ne se prononce jamais", "お est une erreur", "お se dit deux fois"]},
+        {"q": "Que fait 々 ?", "ja": "時々", "options": ["Il répète le kanji d'avant", "Il allonge le son", "Il finit la phrase", "Il marque une question"]},
+        {"q": "Quel signe finit une phrase ?", "options": ["。", "、", "・", "ー"]}
+      ]
+    }
+  ]
+}
