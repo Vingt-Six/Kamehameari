@@ -1,0 +1,10 @@
+# Contenu tiré du livre : ne pas publier dans un repo public
+contenu/
+.DS_Store
+node_modules/
+dist/
+outils/voix/
+audio/
+.env.local
+.env
+.claude/

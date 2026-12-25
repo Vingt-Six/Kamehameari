@@ -11,12 +11,12 @@ D'ici la fin de l'étape 4, l'app marche en local, sans compte.
 2. **Adresse de l'app** : https://supabase.com/dashboard/project/nluostjrmbeqvjcbgeym/auth/url-configuration
    - Site URL : `http://localhost:5273/`
    - Redirect URLs, ajouter : `http://localhost:5273/**`
-   (à compléter avec l'adresse publique quand l'app sera en ligne)
+   En ligne, Site URL devient `https://kamehameari.com/`, et on ajoute la même adresse dans Redirect URLs.
 3. **Google**
    - https://console.cloud.google.com/auth/overview : créer un projet, nom de l'app, e-mail de contact, audience « External ».
    - https://console.cloud.google.com/auth/audience : publier l'app (« In production »), sinon seuls les testeurs listés peuvent entrer.
    - https://console.cloud.google.com/auth/clients/create : type « Web application »
-     - Authorized JavaScript origins : `http://localhost:5273`
+     - Authorized JavaScript origins : `http://localhost:5273` et `https://kamehameari.com`
      - Authorized redirect URIs : `https://nluostjrmbeqvjcbgeym.supabase.co/auth/v1/callback`
    - Copier Client ID et Client Secret ici, puis activer Google :
      https://supabase.com/dashboard/project/nluostjrmbeqvjcbgeym/auth/providers?provider=Google
@@ -27,6 +27,20 @@ D'ici la fin de l'étape 4, l'app marche en local, sans compte.
    Elle reste invisible et n'est pas enregistrée. À la fin, l'app passe toute seule en mode comptes.
 
 La clé secrète et le Client Secret ne vont ni dans un fichier, ni dans un message, ni sur GitHub.
+
+## Le domaine kamehameari.com
+D'abord l'ajouter dans GitHub (Settings > Pages > Custom domain), ensuite seulement dans Cloudflare (DNS > Records),
+toujours avec le nuage gris (« DNS only ») :
+
+| Type | Name | Content |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | vingt-six.github.io |
+
+Quand GitHub a créé le certificat : cocher « Enforce HTTPS ».
 
 ## Les codes d'invitation
 Table `invitations` : https://supabase.com/dashboard/project/nluostjrmbeqvjcbgeym/editor
