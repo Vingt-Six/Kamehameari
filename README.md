@@ -75,28 +75,7 @@ Pour l'installer sur ton téléphone, ouvre le site puis choisis **Sur l'écran 
 | Comptes, progression, contenu privé | Supabase |
 | Hébergement | GitHub Pages, publié à chaque envoi sur `main` |
 
-### Lancer le projet
-
-Il faut [Node.js](https://nodejs.org) 24.
-
-```bash
-git clone https://github.com/Vingt-Six/Kamehameari.git
-cd Kamehameari
-npm install
-npm run dev
-```
-
-L'app s'ouvre sur `http://localhost:5273`, avec les kana et les petits signes. Les tests se lancent avec `npm test`.
-
-Pour brancher les comptes sur ton propre projet Supabase, pars de [`installation.sql`](supabase/installation.sql) et du [guide](supabase/GUIDE.md).
-
-### Pourquoi les mots ne sont pas ici
-
-Le vocabulaire et les phrases viennent d'un manuel du commerce, protégé par le droit d'auteur. Ils ne sont **pas dans ce dépôt** : ils restent dans un espace privé, réservé aux comptes invités. La mise en ligne s'arrête toute seule si ce contenu s'y retrouve par erreur.
-
 ## Crédits
 
 - Voix : [VOICEVOX](https://voicevox.hiroshiba.jp) (`VOICEVOX:九州そら`, `VOICEVOX:雀松朱司`)
 - Polices : LINE Seed JP dans l'app, Yuji Boku pour l'icône (licence SIL OFL 1.1)
-
-Les captures montrent une progression d'exemple.
