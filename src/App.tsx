@@ -4,6 +4,7 @@ import { ecrireProgres, lireProgres } from "./stockage";
 import { charger, type Mot, type Vocab } from "./vocab";
 import { Aujourdhui, compte, Entrainement, motsDe, PageProgres, PageSection, Parcours } from "./Ecrans";
 import { KanaModule } from "./KanaModule";
+import { TableauKana } from "./TableauKana";
 import { estInvite } from "./compte";
 import { Connexion, Invitation, MonCompte } from "./EcransCompte";
 import { useSynchro, type Distant } from "./synchro";
@@ -33,7 +34,7 @@ const aller = (r: string) => {
 
 const MENU = [
   { r: "", icone: "jour", nom: "Aujourd'hui", avec: ["", "session"] },
-  { r: "parcours", icone: "parcours", nom: "Parcours", avec: ["parcours", "section", "kana-test", "signes"] },
+  { r: "parcours", icone: "parcours", nom: "Parcours", avec: ["parcours", "section", "kana-test", "signes", "tableau"] },
   { r: "entrainement", icone: "entrainement", nom: "S'entraîner", avec: ["entrainement", "libre", "kana"] },
   { r: "progres", icone: "progres", nom: "Progrès", avec: ["progres"] },
 ];
@@ -81,7 +82,7 @@ export function App({ mode: acces, compte: moi }: { mode: "local" | "connecte" |
   const monCompte = moi && (
     <MonCompte id={moi.id} email={moi.email} motDePasse={moi.motDePasse} etat={synchro.etat} synchroniser={synchro.lancer} />
   );
-  const libre = ["kana", "kana-test", "signes"].includes(nom);
+  const libre = ["kana", "kana-test", "signes", "tableau"].includes(nom);
   if (!vocab && moi && invite === false && !libre)
     return <main className="sans-menu"><Invitation id={moi.id} onEntre={ouvrir}>{monCompte}</Invitation></main>;
   if (!vocab && moi && invite !== false)
@@ -96,8 +97,8 @@ export function App({ mode: acces, compte: moi }: { mode: "local" | "connecte" |
   if (!vocab)
     return (
       <main>
-        <p className="menu-reduit">{acces !== "local" && <a href="#/">{moi ? "Mon compte" : "Connexion"}</a>}<a href="#/kana">Quiz de kana</a><a href="#/signes">Les petits signes</a></p>
-        {nom === "signes" ? signes : kana}
+        <p className="menu-reduit">{acces !== "local" && <a href="#/">{moi ? "Mon compte" : "Connexion"}</a>}<a href="#/kana">Quiz de kana</a><a href="#/tableau">Tableau</a><a href="#/signes">Petits signes</a></p>
+        {nom === "signes" ? signes : nom === "tableau" ? <TableauKana /> : kana}
       </main>
     );
 
@@ -142,6 +143,7 @@ export function App({ mode: acces, compte: moi }: { mode: "local" | "connecte" |
         {monCompte}
       </PageProgres>;
       case "signes": return signes;
+      case "tableau": return <TableauKana />;
       case "kana":
       case "kana-test": return kana;
       default: return <Aujourdhui {...ctx} />;

@@ -70,6 +70,7 @@ export function Aujourdhui({ vocab, progres, maj }: Contexte) {
           <h1>Pour bien démarrer</h1>
           <p>{progres.kanaOk ? "Kana validés" : "Hiragana, katakana et petits signes"}</p>
           <ul>
+            <li><a href="#/tableau">Tableau des kana</a></li>
             <li><a href="#/kana-test">Test de 20 kana</a></li>
             <li><a href="#/signes">Les petits signes, <span lang="ja">ー ～ っ</span></a></li>
           </ul>
@@ -157,6 +158,7 @@ export function Parcours({ vocab, progres }: Contexte) {
           <div>
             <h2>Pour bien démarrer</h2>
             <ul>
+              {ligne("#/tableau", "Tableau des kana", "Tous les kana, à lire et à écouter", kana)}
               {ligne("#/kana", "S'entraîner aux kana", "Hiragana et katakana", kana)}
               {ligne("#/kana-test", "Test de 20 kana", kana ? "Validé" : "Pour passer aux mots", kana)}
               {ligne("#/signes", "Les petits signes", "Tiret, vague, petit tsu…", progres.signes.length / LECONS.length, `${progres.signes.length} sur ${LECONS.length}`)}
@@ -256,6 +258,7 @@ export function Entrainement({ vocab, progres }: Contexte) {
         <section className="pile">
           <h2>Aussi</h2>
           <Vignette href="#/kana" theme="kana" signe="あ" titre="Kana" aide="Hiragana et katakana, facile ou au clavier" />
+          <Vignette href="#/tableau" theme="kana" signe="ア" titre="Tableau des kana" aide="Tous les kana, à lire et à écouter" />
           <Vignette href="#/signes" theme="signes" signe="っ" titre="Les petits signes" aide="Tiret, vague, petit tsu…" />
           <Vignette href="#/libre/formes/lire" theme="formes" signe="3つ" titre="Dates, prix, âges et compteurs" aide={`${formes(vocab).length} formes à savoir lire, comme 1日 et 3つ`} />
         </section>

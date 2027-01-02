@@ -39,7 +39,8 @@ export function ReglagesKana(p: { reglages: Reglages; onChange: (r: Reglages) =>
   const versRomaji = r.sens === "kana-romaji";
 
   return (
-    <Volets theme="kana" enseigne={kataSeul ? "カナ" : "かな"} titre="Quiz de kana" aide="Choisis ce que tu veux réviser. Les kana ratés reviennent plus souvent.">
+    <Volets theme="kana" enseigne={kataSeul ? "カナ" : "かな"} titre="Quiz de kana" aide="Choisis ce que tu veux réviser. Les kana ratés reviennent plus souvent."
+      actions={<p className="boutons"><a className="secondaire" href="#/tableau">Voir le tableau</a></p>}>
     <form
       className="accueil"
       onSubmit={(e) => {
